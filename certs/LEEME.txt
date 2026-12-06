@@ -1,0 +1,2 @@
+Coloca aquí el certificado CA que descargas desde el botón Connect de TiDB Cloud (isrgrootx1.pem).
+Es un certificado público; se puede subir al repositorio.
